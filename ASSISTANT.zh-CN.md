@@ -3,7 +3,7 @@
 像素城市、角色闯关和复古游戏音色组成产品介绍，适合数字工具与功能说明。
 
 模板与完整下载: https://motiongit.com/@motiongit/motiongit-promo-pixel
-版本: 2.6.7
+版本: 2.6.8
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料
