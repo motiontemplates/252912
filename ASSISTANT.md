@@ -3,7 +3,7 @@
 Explain a digital product with a pixel city, platform-game actions and retro game sound.
 
 Template & full download: https://motiongit.com/@motiongit/motiongit-promo-pixel
-Version: 2.6.8
+Version: 2.6.10
 Demo available. Check the official page for current download availability.
 
 ## Technical reference
